@@ -5,7 +5,7 @@ Copyright 2026 Adam Glover.
 | What | License |
 |---|---|
 | Hardware: `ring-board/`, `case/`, `mounts/` and `images/` | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) |
-| Firmware files on the [Releases](../../releases) page | [PolyForm Noncommercial 1.0.0](LICENSES/PolyForm-Noncommercial-1.0.0.md) |
+| Firmware files in `firmware/` | [PolyForm Noncommercial 1.0.0](LICENSES/PolyForm-Noncommercial-1.0.0.md) |
 | Everything else in this repo (the README and other docs) | [CC BY-NC-SA 4.0](LICENSES/CC-BY-NC-SA-4.0.txt) |
 
 Required Notice: Copyright 2026 Adam Glover (https://github.com/vancityactivist/bzzy-kit)

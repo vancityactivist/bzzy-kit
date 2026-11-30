@@ -74,7 +74,7 @@ Each file is already turned the way it prints best. For a print service (JLC3DP,
 
 You only flash over USB once. After that, the light updates itself over Wi-Fi.
 
-1. Download `bzzy-waveshare_s3_touch_lcd169-<version>-full.bin` from the latest [release](../../releases/latest).
+1. Download [`firmware/bzzy-waveshare_s3_touch_lcd169-0.3.10-full.bin`](firmware/bzzy-waveshare_s3_touch_lcd169-0.3.10-full.bin) (SHA-256 `dc9f5fad45801919e166dad80f15373f791c475de0eee919d6fa6347ad540b24`).
 2. Install esptool. On a Mac, in Terminal:
 
    ```sh
@@ -91,7 +91,7 @@ You only flash over USB once. After that, the light updates itself over Wi-Fi.
 
 4. Press RST. The light shows the bzzy logo.
 
-The other `-full.bin` files are for bzzy's test boards. The files without `-full` are the over-the-air updates, which lights download themselves.
+It doesn't matter that this file is older than the newest firmware: once the light is set up, it updates itself to the latest release on its first quiet moment.
 
 ## Set it up
 
