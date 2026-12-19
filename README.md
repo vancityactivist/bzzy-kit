@@ -49,6 +49,8 @@ Rough cost: about US$30 to $50 for 5 assembled boards before shipping and duty. 
 | `back.stl` | **Black** | Back plate, with the rail the mounts slide onto |
 | `trim.stl` | **Black** | Sleeve round the Waveshare board. Keeps LED light off the screen |
 
+**Updated 2026-12-19, after the first full build.** `light.stl` and `frame.stl` now fit the top switch: the earlier files left too little room over it, so the front cap stood off the body and the button cap missed the switch's plunger. `back.stl` has thicker walls round the screw heads (1.2 mm, for nylon printing). If you printed the earlier files, reprint `light.stl` and `frame.stl`. The other parts still fit.
+
 Each file is already turned the way it prints best. For a print service (JLC3DP, PCBWay, Craftcloud, a local shop), order the two frosted parts in translucent resin with a matte finish, so the LEDs don't show as dots, and the rest in black.
 
 **Mounts** all slide onto the rail on the back plate and click into place:
